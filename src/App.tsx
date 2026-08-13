@@ -17,6 +17,7 @@ import { ProductsView } from './components/ProductsView';
 import { MarketsView } from './components/MarketsView';
 import { BrokersView } from './components/BrokersView';
 import { ProTerminalView } from './components/ProTerminalView';
+import { DisqusForum } from './components/DisqusForum';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<NavTab | 'home'>('home');
@@ -138,6 +139,9 @@ export default function App() {
                 </div>
               </div>
             </section>
+
+            {/* Community Discussion Forum at bottom of landing page */}
+            <DisqusForum />
           </div>
         )}
 
