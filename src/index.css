@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #b6c4ff;
+  --color-primary-container: #2962ff;
+  --color-on-primary-container: #f7f5ff;
+  --color-outline: #8d90a2;
+  --color-outline-variant: #434656;
+  --color-secondary-container: #434653;
+  --color-on-secondary: #2c303c;
+  --color-surface-border: #363A45;
+  --color-surface-container: #1c2026;
+  --color-surface-container-low: #181c22;
+  --color-surface-container-lowest: #0a0e14;
+  --color-surface-container-highest: #31353b;
+  --color-surface-card: #1E222D;
+  --color-surface-variant: #31353b;
+  --color-signal-danger: #F23645;
+  --color-signal-success: #089981;
+  --color-text-muted: #787B86;
+  --color-on-surface: #dfe2ea;
+  --color-on-surface-variant: #c3c5d8;
+  --color-background: #101419;
+  --color-surface: #101419;
+
+  --font-numerical-data: 'JetBrains Mono', monospace;
+  --font-headline-lg: 'JetBrains Mono', monospace;
+  --font-headline-md: 'JetBrains Mono', monospace;
+  --font-label-bold: 'JetBrains Mono', monospace;
+  --font-label-md: 'JetBrains Mono', monospace;
+  --font-body-lg: 'Inter', sans-serif;
+  --font-body-md: 'Inter', sans-serif;
+  --font-body-sm: 'Inter', sans-serif;
+}
+
+/* Custom font utilities matching exact design specifications */
+.font-numerical-data {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.font-headline-lg {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.font-headline-md {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+}
+
+.font-body-lg {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-body-md {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-body-sm {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.font-label-bold {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+}
+
+.font-label-md {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 500;
+}
+
+/* Custom scrollbar hiding */
+::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

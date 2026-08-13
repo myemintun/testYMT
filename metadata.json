@@ -1,0 +1,6 @@
+{
+  "name": "TradingView",
+  "description": "Financial market research and trading analysis terminal with real-time tickers, community ideas, top market stories, and space mission story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
